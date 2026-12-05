@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const assetPathPrefix = "/assets";
+const assetPathPrefix = "./assets";
 const imgAnantachaiSaothong0DkdtsfbXc8Unsplash1 = `${assetPathPrefix}/69701.png`;
 const imgAnantachaiSaothong0DkdtsfbXc8Unsplash2 = `${assetPathPrefix}/01bc0.png`;
 const imgStar = `${assetPathPrefix}/474a6.png`;
