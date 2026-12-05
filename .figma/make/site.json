@@ -1,0 +1,10 @@
+{
+  "description": "Explore visa services, get guidance on application requirements, and find support for navigating the visa process with Issa Compass.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
